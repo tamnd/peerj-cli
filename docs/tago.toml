@@ -1,0 +1,10 @@
+title       = "peerj"
+baseURL     = "https://peerj-cli.tamnd.com/"
+description = "A command line for peerj."
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/peerj-cli"
